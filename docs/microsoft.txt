@@ -1,0 +1,188 @@
+# MICROSOFT – COMPANY KNOWLEDGE BASE
+
+## 1. Company Overview
+Microsoft Corporation is a multinational technology company that develops computer software, cloud computing services, artificial intelligence solutions, hardware, gaming products, and enterprise applications.
+
+Founded: April 4, 1975
+Founders: Bill Gates and Paul Allen
+Headquarters: Redmond, Washington, USA
+CEO: Satya Nadella
+Industry: Information Technology
+Parent Company: Independent publicly traded company
+
+Microsoft's mission is to empower every person and every organization on the planet to achieve more.
+
+## 2. History and Background
+Microsoft was founded by Bill Gates and Paul Allen in 1975.
+
+Initially, the company focused on developing programming language software for personal computers.
+
+Microsoft became widely recognized through MS-DOS and the Windows operating system.
+
+In 1989, Microsoft introduced Microsoft Office, which became one of its most important productivity software products.
+
+Over time, Microsoft expanded into cloud computing, gaming, enterprise software, cybersecurity, artificial intelligence, and professional networking.
+
+Satya Nadella became CEO in 2014 and led Microsoft's strategic shift toward cloud computing and AI.
+
+## 3. Mission and Vision
+Mission: To empower every person and every organization on the planet to achieve more.
+
+Vision: To create technology that helps individuals and organizations improve productivity, innovation, communication, and business performance.
+
+## 4. Major Products and Services
+
+### Windows
+Windows is Microsoft's operating system used on desktop computers, laptops, and business devices.
+
+### Microsoft 365
+Microsoft 365 is a subscription-based productivity suite containing:
+- Microsoft Word
+- Microsoft Excel
+- Microsoft PowerPoint
+- Microsoft Outlook
+- Microsoft Teams
+- OneDrive
+
+### Microsoft Azure
+Azure is Microsoft's cloud computing platform.
+
+It provides:
+- Virtual machines
+- Cloud storage
+- Databases
+- Networking
+- Artificial intelligence services
+- Application hosting
+- Data analytics
+- Security solutions
+
+### Microsoft Teams
+Teams is a collaboration platform used for meetings, messaging, file sharing, and workplace communication.
+
+### GitHub
+GitHub is a platform for hosting source code, version control, and collaboration among software developers.
+
+Microsoft acquired GitHub in 2018.
+
+### LinkedIn
+LinkedIn is a professional networking platform used for recruitment, career development, and business networking.
+
+Microsoft acquired LinkedIn in 2016.
+
+### Visual Studio
+Visual Studio is an integrated development environment used for developing applications.
+
+### Visual Studio Code
+VS Code is a lightweight source-code editor supporting multiple programming languages and extensions.
+
+### Xbox
+Xbox is Microsoft's gaming brand, including gaming consoles, subscriptions, and digital gaming services.
+
+### Microsoft Copilot
+Copilot is Microsoft's AI assistant brand integrated into various products and services.
+
+## 5. Artificial Intelligence and Innovation
+Microsoft is investing heavily in generative AI and enterprise AI applications.
+
+Important technologies include:
+
+- Microsoft Copilot: AI assistant integrated into Microsoft products.
+- Azure AI: Cloud-based AI development and deployment services.
+- Azure OpenAI: Access to supported OpenAI models through Azure.
+- GitHub Copilot: AI-powered coding assistant.
+- Phi models: Microsoft's family of small language models.
+- Microsoft Research: Research organization working on AI, computing, and emerging technologies.
+
+Applications include:
+- Automated code generation.
+- Natural language processing.
+- Business intelligence.
+- Document summarization.
+- Intelligent chatbots.
+- Data analysis.
+- Enterprise automation.
+
+## 6. Business Model
+Microsoft generates revenue through:
+
+1. Cloud computing services through Azure.
+2. Microsoft 365 subscriptions.
+3. Windows licenses.
+4. Enterprise software and services.
+5. Gaming products and subscriptions.
+6. LinkedIn services and advertising.
+7. Devices and hardware.
+8. AI-related software and cloud services.
+
+Cloud computing and productivity software are major parts of Microsoft's business.
+
+## 7. Competitors
+- Google: Search, productivity applications, cloud computing, and AI.
+- Amazon: Cloud infrastructure through AWS.
+- Apple: Operating systems and consumer hardware.
+- Oracle: Enterprise databases and cloud services.
+- Salesforce: Customer relationship management.
+- IBM: Enterprise technology and cloud services.
+- Sony: Gaming consoles and services.
+
+## 8. Strengths
+- Strong global brand.
+- Large enterprise customer base.
+- Windows operating system ecosystem.
+- Azure cloud infrastructure.
+- Microsoft 365 productivity applications.
+- Strong developer community.
+- Significant AI investments.
+- Diverse revenue sources.
+
+## 9. Challenges
+- Competition in cloud computing.
+- Cybersecurity threats.
+- Data privacy and regulatory requirements.
+- AI safety and responsible AI concerns.
+- Software vulnerabilities.
+- Competition in gaming and productivity applications.
+
+## 10. Frequently Asked Questions
+
+Q1. Who founded Microsoft?
+Answer: Bill Gates and Paul Allen.
+
+Q2. When was Microsoft founded?
+Answer: April 4, 1975.
+
+Q3. Where is Microsoft's headquarters?
+Answer: Redmond, Washington, USA.
+
+Q4. Who is Microsoft's CEO?
+Answer: Satya Nadella.
+
+Q5. What is Microsoft Azure?
+Answer: Azure is Microsoft's cloud computing platform that provides infrastructure, databases, networking, AI, and application hosting services.
+
+Q6. What is Microsoft 365?
+Answer: Microsoft 365 is a productivity subscription containing applications such as Word, Excel, PowerPoint, Outlook, and Teams.
+
+Q7. What is GitHub?
+Answer: GitHub is a platform for source-code hosting, version control, and software collaboration.
+
+Q8. Does Microsoft own LinkedIn?
+Answer: Yes. Microsoft acquired LinkedIn in 2016.
+
+Q9. What is GitHub Copilot?
+Answer: GitHub Copilot is an AI-powered programming assistant that helps developers write and understand code.
+
+Q10. What is Microsoft Copilot?
+Answer: Microsoft Copilot is an AI assistant integrated into Microsoft's products and services.
+
+Q11. What is Microsoft's main business?
+Answer: Microsoft operates across cloud computing, productivity software, enterprise solutions, personal computing, gaming, and AI.
+
+## 11. Important Keywords
+Microsoft, Bill Gates, Paul Allen, Satya Nadella, Windows, Azure, Microsoft 365, Word, Excel, PowerPoint, Teams, GitHub, LinkedIn, Visual Studio, Copilot, GitHub Copilot, Artificial Intelligence, Cloud Computing, Enterprise Software.
+
+## 12. Official References
+https://www.microsoft.com/
+https://azure.microsoft.com/
+https://www.microsoft.com/en-us/about

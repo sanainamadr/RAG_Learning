@@ -1,0 +1,175 @@
+# NVIDIA – COMPANY KNOWLEDGE BASE
+
+## 1. Company Overview
+NVIDIA Corporation is a multinational technology company specializing in graphics processing units (GPUs), artificial intelligence computing, accelerated computing, data-center infrastructure, and semiconductor technologies.
+
+Founded: April 1993
+Founders: Jensen Huang, Chris Malachowsky, and Curtis Priem
+Headquarters: Santa Clara, California, USA
+CEO: Jensen Huang
+Industry: Semiconductors and Computing Technology
+
+NVIDIA is one of the most important companies in the development of modern AI computing infrastructure.
+
+## 2. History and Background
+NVIDIA was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem.
+
+Initially, the company focused on graphics processing technology for computers and gaming.
+
+In 1999, NVIDIA introduced the GeForce 256, which helped establish the modern GPU market.
+
+Later, NVIDIA expanded into professional graphics, scientific computing, artificial intelligence, autonomous vehicles, robotics, and data-center computing.
+
+The introduction of CUDA in 2006 allowed developers to use NVIDIA GPUs for general-purpose parallel computing.
+
+This development helped GPUs become important for deep learning and AI research.
+
+## 3. Mission and Vision
+NVIDIA focuses on advancing accelerated computing and AI technologies to solve complex computational problems.
+
+Its vision includes enabling breakthroughs in artificial intelligence, scientific research, robotics, graphics, and high-performance computing.
+
+## 4. Major Products and Technologies
+
+### NVIDIA GeForce
+GeForce is NVIDIA's GPU product family designed primarily for gaming and consumer computers.
+
+### NVIDIA RTX
+RTX technologies support advanced graphics features such as:
+- Ray tracing.
+- AI-assisted rendering.
+- Realistic lighting.
+- Advanced visualization.
+
+### CUDA
+CUDA stands for Compute Unified Device Architecture.
+
+It is NVIDIA's parallel computing platform and programming model that allows developers to use GPUs for general-purpose computing.
+
+CUDA is widely used in:
+- Deep learning.
+- Machine learning.
+- Scientific computing.
+- Image processing.
+- High-performance computing.
+
+### NVIDIA DGX
+DGX systems are integrated computing platforms designed for AI training and inference workloads.
+
+### NVIDIA Data Center GPUs
+These GPUs provide accelerated computing capabilities for AI models, large language models, and enterprise applications.
+
+### NVIDIA Jetson
+Jetson is a family of embedded computing platforms used for robotics, computer vision, and edge AI.
+
+### NVIDIA DRIVE
+DRIVE is NVIDIA's automotive computing platform designed for intelligent vehicles and autonomous driving development.
+
+### NVIDIA Omniverse
+Omniverse supports 3D collaboration, simulation, and industrial digital twins.
+
+### NVIDIA AI Enterprise
+An enterprise software platform supporting the development and deployment of AI applications.
+
+## 5. Artificial Intelligence and Deep Learning
+NVIDIA plays an important role in the AI ecosystem by providing hardware and software infrastructure.
+
+Its GPUs are widely used to train deep learning models.
+
+Common applications include:
+
+- Large Language Models (LLMs).
+- Generative AI.
+- Natural Language Processing.
+- Computer Vision.
+- Speech Recognition.
+- Robotics.
+- Autonomous Driving.
+- Scientific Research.
+
+### Why are GPUs important for AI?
+GPUs can perform many mathematical operations simultaneously.
+
+Deep learning models require large numbers of matrix and tensor calculations.
+
+GPUs accelerate these operations and reduce the time needed to train and run AI models.
+
+## 6. Business Model
+NVIDIA earns revenue through:
+
+1. Data-center GPUs and computing systems.
+2. Gaming GPUs.
+3. Professional visualization products.
+4. Automotive computing platforms.
+5. Networking products.
+6. Enterprise AI software and services.
+
+Data-center computing is a major part of NVIDIA's business.
+
+## 7. Competitors
+- AMD: GPUs and AI accelerators.
+- Intel: CPUs and AI computing technologies.
+- Qualcomm: Mobile and AI processors.
+- Google: Custom AI accelerators and cloud computing.
+- Amazon: Custom AI chips and cloud infrastructure.
+- Other semiconductor companies developing AI accelerators.
+
+## 8. Strengths
+- Strong GPU technology.
+- CUDA software ecosystem.
+- Significant AI infrastructure presence.
+- Strong developer community.
+- Advanced semiconductor designs.
+- Broad data-center ecosystem.
+- Strong relationships with cloud providers.
+
+## 9. Challenges
+- Semiconductor supply-chain constraints.
+- High research and development costs.
+- Competition from AMD and custom AI chips.
+- Export restrictions.
+- High energy requirements of AI data centers.
+- Rapid changes in semiconductor technology.
+
+## 10. Frequently Asked Questions
+
+Q1. Who founded NVIDIA?
+Answer: Jensen Huang, Chris Malachowsky, and Curtis Priem.
+
+Q2. When was NVIDIA founded?
+Answer: April 1993.
+
+Q3. Where is NVIDIA headquartered?
+Answer: Santa Clara, California, USA.
+
+Q4. Who is NVIDIA's CEO?
+Answer: Jensen Huang.
+
+Q5. What does NVIDIA manufacture?
+Answer: NVIDIA designs GPUs, AI accelerators, networking products, and accelerated computing platforms.
+
+Q6. What is a GPU?
+Answer: A Graphics Processing Unit is a processor designed to perform many operations in parallel, making it useful for graphics and AI workloads.
+
+Q7. What is CUDA?
+Answer: CUDA is NVIDIA's parallel computing platform and programming model for GPU-based computing.
+
+Q8. Why are NVIDIA GPUs used in AI?
+Answer: GPUs efficiently perform parallel mathematical operations required by machine learning and deep learning models.
+
+Q9. What is NVIDIA GeForce?
+Answer: GeForce is NVIDIA's graphics processing product family primarily designed for gaming and consumer computers.
+
+Q10. What is NVIDIA Jetson?
+Answer: Jetson is an embedded computing platform used in robotics and edge AI applications.
+
+Q11. Does NVIDIA create all AI models that run on its GPUs?
+Answer: No. NVIDIA provides computing hardware and software infrastructure, while many organizations independently develop and train AI models using those platforms.
+
+## 11. Important Keywords
+NVIDIA, Jensen Huang, GPU, Graphics Processing Unit, CUDA, GeForce, RTX, DGX, Deep Learning, Artificial Intelligence, Machine Learning, AI Accelerators, Data Center, Jetson, Omniverse, Robotics, Computer Vision, High Performance Computing.
+
+## 12. Official References
+https://www.nvidia.com/
+https://www.nvidia.com/en-us/about-nvidia/
+https://investor.nvidia.com/
